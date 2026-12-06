@@ -8,8 +8,4 @@ Grupo 07:
 Grupo 08:
 Grupo 09:
 Grupo 10:
-<<<<<<< HEAD
-Frases:Sabadin sabadin
-=======
-Frases:Axe is back
->>>>>>> branch 'develop' of https://github.com/cibertec-academy/muro-clase-20261204020012.git
+Frases:Sabadin
