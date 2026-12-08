@@ -1,5 +1,5 @@
 Grupo 01:Edgar Correa
-Grupo 02:
+Grupo 02:Manuel Rios
 Grupo 03:
 Grupo 04:
 Grupo 05:Robert Flores
@@ -8,4 +8,4 @@ Grupo 07:
 Grupo 08:
 Grupo 09:
 Grupo 10:
-Frases:Sabadin 
+Frases:Cibertec 
